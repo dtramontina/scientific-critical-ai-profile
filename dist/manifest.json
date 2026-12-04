@@ -1,0 +1,59 @@
+{
+  "name": "scientific-critical-ai-profile",
+  "version": "1.0.0",
+  "built_at_utc": "2026-12-04T16:47:43.526646+00:00",
+  "canonical_sha256": "1bc444ca2ac973db4765f2260aceab5ad628b6d88f762cd867582fe8a13544bd",
+  "compact_sha256": "83afd1957e2f83f1d90ee74ab2d029841539b77f5245cbaaa6273f4a3016783d",
+  "artifacts": {
+    "gemini/gem_instructions.md": {
+      "bytes": 3759,
+      "chars": 3757,
+      "sha256": "1bc444ca2ac973db4765f2260aceab5ad628b6d88f762cd867582fe8a13544bd"
+    },
+    "antigravity/GEMINI.md": {
+      "bytes": 3759,
+      "chars": 3757,
+      "sha256": "1bc444ca2ac973db4765f2260aceab5ad628b6d88f762cd867582fe8a13544bd"
+    },
+    "universal/AGENTS.md": {
+      "bytes": 3759,
+      "chars": 3757,
+      "sha256": "1bc444ca2ac973db4765f2260aceab5ad628b6d88f762cd867582fe8a13544bd"
+    },
+    "claude/CLAUDE.md": {
+      "bytes": 3759,
+      "chars": 3757,
+      "sha256": "1bc444ca2ac973db4765f2260aceab5ad628b6d88f762cd867582fe8a13544bd"
+    },
+    "chatgpt/custom_gpt_instructions.md": {
+      "bytes": 3759,
+      "chars": 3757,
+      "sha256": "1bc444ca2ac973db4765f2260aceab5ad628b6d88f762cd867582fe8a13544bd"
+    },
+    "chatgpt/custom_instructions_1500.txt": {
+      "bytes": 1323,
+      "chars": 1321,
+      "sha256": "83afd1957e2f83f1d90ee74ab2d029841539b77f5245cbaaa6273f4a3016783d"
+    },
+    "cursor/scientific-critical.mdc": {
+      "bytes": 3878,
+      "chars": 3874,
+      "sha256": "7530c39cb90b016946f7d374909fdbd563161f78869a99c8e2d0456d22658e91"
+    },
+    "copilot/copilot-instructions.md": {
+      "bytes": 3759,
+      "chars": 3757,
+      "sha256": "1bc444ca2ac973db4765f2260aceab5ad628b6d88f762cd867582fe8a13544bd"
+    },
+    "ollama/Modelfile": {
+      "bytes": 3942,
+      "chars": 3940,
+      "sha256": "f400025b9e407c37e3fca3c2642206cc76a82d96bad62a2c3a2c50faa9d293bf"
+    },
+    "api/system_prompt.json": {
+      "bytes": 4402,
+      "chars": 4402,
+      "sha256": "2efa36c11947400b8c5f6e54092edb2f9350880423cd5aeb52fd7fbead58f19f"
+    }
+  }
+}
